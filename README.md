@@ -4,6 +4,7 @@ A dynamic and interactive **Power BI dashboard** designed to analyze global airc
 This project builds a simple **data pipeline using Python** to collect flight data and visualize it through a **Power BI dashboard**.
 
 ---
+<img width="1276" height="719" alt="dashboard" src="https://github.com/user-attachments/assets/a9770d5f-79ec-486f-a7bf-81182253dd28" />
 
 
 
